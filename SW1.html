@@ -3,9 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seatwork 1</title>
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, serif;
+            height: 100vh;           
+            margin: 0;
+            background: rgb(170,229,164);
+            display: flex;
+            justify-content: center;  
+            align-items: center;     
+            flex-direction: column;  
+            display: 100%; 
+        }
+
+        .container {
+            background: rgb(170,229,164);
+            padding: 20px;
+            height: 260px;
+            width: 300px;
+            outline: 1.5px solid white;
+            text-align: left;
+        }
+    </style>
 </head>
 <body>
-    
+    <h1>Log In Your Account</h1>
+    <form>
+        <div class="container">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"
+            placeholder="Name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+            placeholder="@gmail.com" required><br><br>
+
+            <label for="checkboxID">
+                <input type="checkbox" id="checkboxID" name="checkboxName"> Stay Logged In?
+            </label><br><br>
+
+            <button type="button" onclick="Pio_()" type; submit >Log In</button>
+        </div>
+
+
+
+    </form>
+
+    <script>
+
+
+        function Pio_() {
+            let Pio = document.getElementById("checkboxID").checked;
+
+            if (Pio) {
+                alert("You chose to stay logged in!");
+            } else {
+                alert("You did not choose to stay logged in.");
+            }
+        }
+    </script>
 </body>
 </html>
